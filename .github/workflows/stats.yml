@@ -32,10 +32,20 @@ jobs:
           git add assets/github-streak.svg
           if git diff --cached --quiet; then
             echo "No changes to commit"
-          else
-            git commit -m "chore: update streak card"
-            git push
+            exit 0
           fi
+          git commit -m "chore: update streak card"
+          # Another commit may land on main while this job runs, so sync and retry.
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push rejected (attempt $attempt), retrying..."
+            sleep $((attempt * 5))
+          done
+          echo "Push failed after 3 attempts" >&2
+          exit 1
 
   # 2. Most used languages (runs after the streak job to avoid push conflicts)
   languages:
