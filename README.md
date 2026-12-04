@@ -1,0 +1,72 @@
+<p align="center">
+  <img src="./assets/profile-banner.svg" alt="Raden Bagus Indra Wijaya Nugraha, Informatics Engineering Student" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/indrawijayanugraha"><img src="https://img.shields.io/badge/LinkedIn-0b1220?style=flat-square&logoColor=22d3ee" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/indrwjyn"><img src="https://img.shields.io/badge/Instagram-0b1220?style=flat-square&logo=instagram&logoColor=22d3ee" alt="Instagram"></a>
+  <a href="https://github.com/indrwjyn"><img src="https://img.shields.io/badge/GitHub-0b1220?style=flat-square&logo=github&logoColor=22d3ee" alt="GitHub"></a>
+</p>
+
+<img src="./assets/section-about.svg" alt="About" width="100%">
+
+```yaml
+name:       Raden Bagus Indra Wijaya Nugraha
+role:       Informatics Engineering student at UMS (2024 to 2028)
+focus:      Cloud, containers, enterprise networking
+approach:   Build hands-on labs, then document the proof and the problems found
+learning:   Kubernetes, AWS Cloud Practitioner, CCST Networking then CCNA
+also:       IoT prototyping with Arduino, Wokwi, and Cirkit Designer
+community:  HIMATIF UMS, Event Chair for two events (2025 and 2026)
+status:     Open to internships in cloud, DevOps, and network engineering
+```
+
+<img src="./assets/section-stack.svg" alt="Stack" width="100%">
+
+| Domain | Stack |
+| --- | --- |
+| `CLOUD` | ![AWS](https://img.shields.io/badge/AWS-0b1220?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-0b1220?style=flat-square&logo=docker&logoColor=22d3ee) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0b1220?style=flat-square&logo=githubactions&logoColor=22d3ee) ![Nginx](https://img.shields.io/badge/Nginx-0b1220?style=flat-square&logo=nginx&logoColor=22d3ee) ![Linux](https://img.shields.io/badge/Linux-0b1220?style=flat-square&logo=linux&logoColor=22d3ee) ![Debian](https://img.shields.io/badge/Debian-0b1220?style=flat-square&logo=debian&logoColor=22d3ee) ![Railway](https://img.shields.io/badge/Railway-0b1220?style=flat-square&logo=railway&logoColor=22d3ee) ![Vercel](https://img.shields.io/badge/Vercel-0b1220?style=flat-square&logo=vercel&logoColor=22d3ee) |
+| `NETWORK` | ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-0b1220?style=flat-square&logo=cisco&logoColor=22d3ee) ![MikroTik](https://img.shields.io/badge/MikroTik-0b1220?style=flat-square&logo=mikrotik&logoColor=22d3ee) ![VLAN and ACL](https://img.shields.io/badge/VLAN_and_ACL-0b1220?style=flat-square) ![Samba AD DC](https://img.shields.io/badge/Samba_AD_DC-0b1220?style=flat-square) ![TLS and HSTS](https://img.shields.io/badge/TLS_and_HSTS-0b1220?style=flat-square) ![Wireshark](https://img.shields.io/badge/Wireshark-0b1220?style=flat-square&logo=wireshark&logoColor=22d3ee) |
+| `WEB` | ![HTML5](https://img.shields.io/badge/HTML5-0b1220?style=flat-square&logo=html5&logoColor=22d3ee) ![CSS3](https://img.shields.io/badge/CSS3-0b1220?style=flat-square&logo=css3&logoColor=22d3ee) ![JavaScript](https://img.shields.io/badge/JavaScript-0b1220?style=flat-square&logo=javascript&logoColor=22d3ee) ![TypeScript](https://img.shields.io/badge/TypeScript-0b1220?style=flat-square&logo=typescript&logoColor=22d3ee) ![Next.js](https://img.shields.io/badge/Next.js-0b1220?style=flat-square&logo=nextdotjs&logoColor=22d3ee) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0b1220?style=flat-square&logo=tailwindcss&logoColor=22d3ee) ![PHP](https://img.shields.io/badge/PHP-0b1220?style=flat-square&logo=php&logoColor=22d3ee) ![Python](https://img.shields.io/badge/Python-0b1220?style=flat-square&logo=python&logoColor=22d3ee) ![Django](https://img.shields.io/badge/Django-0b1220?style=flat-square&logo=django&logoColor=22d3ee) |
+| `DATA` | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0b1220?style=flat-square&logo=postgresql&logoColor=22d3ee) ![MySQL](https://img.shields.io/badge/MySQL-0b1220?style=flat-square&logo=mysql&logoColor=22d3ee) ![Prisma](https://img.shields.io/badge/Prisma-0b1220?style=flat-square&logo=prisma&logoColor=22d3ee) ![Supabase](https://img.shields.io/badge/Supabase-0b1220?style=flat-square&logo=supabase&logoColor=22d3ee) ![Google Sheets](https://img.shields.io/badge/Google_Sheets-0b1220?style=flat-square&logo=googlesheets&logoColor=22d3ee) |
+| `IOT` | ![Arduino IDE](https://img.shields.io/badge/Arduino_IDE-0b1220?style=flat-square&logo=arduino&logoColor=22d3ee) ![Wokwi](https://img.shields.io/badge/Wokwi-0b1220?style=flat-square) ![Cirkit Designer](https://img.shields.io/badge/Cirkit_Designer-0b1220?style=flat-square) ![Proteus 8](https://img.shields.io/badge/Proteus_8-0b1220?style=flat-square) |
+| `TOOLS` | ![VS Code](https://img.shields.io/badge/VS_Code-0b1220?style=flat-square&logo=visualstudiocode&logoColor=22d3ee) ![VirtualBox](https://img.shields.io/badge/VirtualBox-0b1220?style=flat-square&logo=virtualbox&logoColor=22d3ee) ![Laragon](https://img.shields.io/badge/Laragon-0b1220?style=flat-square) ![DBDesigner 4](https://img.shields.io/badge/DBDesigner_4-0b1220?style=flat-square) ![Octoparse](https://img.shields.io/badge/Octoparse-0b1220?style=flat-square) |
+
+<img src="./assets/section-projects.svg" alt="Projects" width="100%">
+
+| Track | Project | Summary |
+| --- | --- | --- |
+| `CLOUD` | [aws-django-vpc-ec2-s3-rds](https://github.com/indrwjyn/aws-django-vpc-ec2-s3-rds) | Django deployed to AWS in three stages: custom VPC, EC2, S3, IAM with least privilege, and RDS PostgreSQL in a private subnet |
+| `SERVER` | [nginx-vhost-tls-hardening-lab](https://github.com/indrwjyn/nginx-vhost-tls-hardening-lab) | Multi-domain virtual hosting, HTTPS, 301 redirects, TLS hardening, and HSTS, verified with openssl, nmap, and Wireshark |
+| `IDENTITY` | [sso-samba-ad-lab](https://github.com/indrwjyn/sso-samba-ad-lab) | NIS and Samba Active Directory with Linux and Windows domain join, Kerberos, and DNS SRV |
+| `NETWORK` | [smart-office-vlan-packet-tracer](https://github.com/indrwjyn/smart-office-vlan-packet-tracer) | Office network with 5 VLANs, inter-VLAN routing, DHCP, and ACL-based access control |
+| `CONTAINER` | [Kelompok-Framework-PCM-Gatak](https://github.com/indrwjyn/Kelompok-Framework-PCM-Gatak) | Django app with Docker, Docker Compose, GitHub Actions, and PostgreSQL on Supabase (group project, copy of the original repository) |
+| `SECURITY` | api-key-storage (private repository) | API key manager with AES-256-GCM encryption, TOTP 2FA, audit log, Next.js, Prisma, and PostgreSQL, deployed on Vercel |
+| `APP` | [warehouse-pro-v3](https://github.com/indrwjyn/warehouse-pro-v3) | Warehouse management with role-based access, atomic stock transactions, and shipment tracking |
+| `APP` | [hotel-management-system](https://github.com/indrwjyn/hotel-management-system) | Hotel booking and admin dashboard in PHP and MySQL |
+| `DATA` | [coffee-sales-data-analysis](https://github.com/indrwjyn/coffee-sales-data-analysis) | Analysis of 149,116 coffee shop transactions in Google Sheets |
+
+<img src="./assets/section-credentials.svg" alt="Credentials" width="100%">
+
+- AWS Academy Cloud Foundations (20 hours of hands-on labs)
+- Cisco Networking Academy: Networking Basics
+- AWS Educate: Introduction to Generative AI
+
+<img src="./assets/section-statistics.svg" alt="Statistics" width="100%">
+
+<table>
+  <tr>
+    <td width="55%" valign="middle">
+      <img src="./assets/github-streak.svg" alt="GitHub contribution streak" width="100%">
+    </td>
+    <td width="45%" valign="middle">
+      <img src="./metrics.plugin.languages.svg" alt="Most used languages" width="100%">
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/indrwjyn/indrwjyn/output/galaga-contribution-graph-dark.svg" alt="Galaga contribution graph" width="100%">
+</p>
+
+<sub>Statistics are generated by GitHub Actions and refreshed daily.</sub>

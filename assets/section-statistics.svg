@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="34" viewBox="0 0 880 34" role="img" aria-label="Statistics">
+  <style>text { font-family: 'JetBrains Mono', 'SF Mono', Consolas, 'Courier New', monospace; }</style>
+  <rect width="880" height="34" rx="4" fill="#070b14"/>
+  <rect x="0.5" y="0.5" width="879" height="33" rx="4" fill="none" stroke="#1e293b"/>
+  <rect x="14" y="13" width="8" height="8" fill="#22d3ee"/>
+  <text x="34" y="22" font-size="13" fill="#22d3ee">05</text>
+  <text x="62" y="22" font-size="13" letter-spacing="3" fill="#e2e8f0">STATISTICS</text>
+  <line x1="180" y1="17" x2="866" y2="17" stroke="#1e293b"/>
+</svg>
