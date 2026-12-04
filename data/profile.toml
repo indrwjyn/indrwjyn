@@ -1,0 +1,244 @@
+# =====================================================================
+# SUMBER DATA PROFIL (satu-satunya file yang perlu kamu edit)
+#
+# Cara pakai:
+#   1. Edit file ini (tambah proyek, sertifikat, skill, dan seterusnya)
+#   2. Jalankan:  python scripts/build_readme.py
+#   3. Commit dan push README.md yang baru
+#   4. Teks LinkedIn ada di .local/linkedin.md (salin dan tempel manual)
+#
+# Jangan isi data rahasia di sini (token, password, email, NIM, nomor HP).
+# File ini ikut terunggah ke GitHub dan bersifat publik.
+# =====================================================================
+
+[identity]
+name       = "Raden Bagus Indra Wijaya Nugraha"
+github     = "indrwjyn"
+linkedin   = "https://www.linkedin.com/in/indrawijayanugraha"
+instagram  = "https://www.instagram.com/indrwjyn"
+university = "Universitas Muhammadiyah Surakarta (UMS)"
+study_start = "Sep 2024"
+study_end   = "Aug 2028"
+
+# Blok "About" di README. Urutan baris mengikuti urutan di bawah.
+[about]
+name      = "Raden Bagus Indra Wijaya Nugraha"
+role      = "Informatics Engineering student at UMS (2024 to 2028)"
+focus     = "Cloud, containers, enterprise networking"
+approach  = "Build hands-on labs, then document the proof and the problems found"
+learning  = "Kubernetes, AWS Cloud Practitioner, CCST Networking then CCNA"
+also      = "IoT prototyping with Arduino, Wokwi, and Cirkit Designer"
+community = "HIMATIF UMS, Event Chair for two events (2025 and 2026)"
+status    = "Open to internships in cloud, DevOps, and network engineering"
+
+# Tech stack. "logo" boleh dihapus kalau tidak ada ikon di simple-icons.
+[[stack]]
+domain = "CLOUD"
+items = [
+  { label = "AWS" },
+  { label = "Docker", logo = "docker" },
+  { label = "GitHub Actions", logo = "githubactions" },
+  { label = "Nginx", logo = "nginx" },
+  { label = "Linux", logo = "linux" },
+  { label = "Debian", logo = "debian" },
+  { label = "Railway", logo = "railway" },
+  { label = "Vercel", logo = "vercel" },
+]
+
+[[stack]]
+domain = "NETWORK"
+items = [
+  { label = "Cisco Packet Tracer", logo = "cisco" },
+  { label = "MikroTik", logo = "mikrotik" },
+  { label = "VLAN and ACL" },
+  { label = "Samba AD DC" },
+  { label = "TLS and HSTS" },
+  { label = "Wireshark", logo = "wireshark" },
+]
+
+[[stack]]
+domain = "WEB"
+items = [
+  { label = "HTML5", logo = "html5" },
+  { label = "CSS3", logo = "css3" },
+  { label = "JavaScript", logo = "javascript" },
+  { label = "TypeScript", logo = "typescript" },
+  { label = "Next.js", logo = "nextdotjs" },
+  { label = "Tailwind CSS", logo = "tailwindcss" },
+  { label = "PHP", logo = "php" },
+  { label = "Python", logo = "python" },
+  { label = "Django", logo = "django" },
+]
+
+[[stack]]
+domain = "DATA"
+items = [
+  { label = "PostgreSQL", logo = "postgresql" },
+  { label = "MySQL", logo = "mysql" },
+  { label = "Prisma", logo = "prisma" },
+  { label = "Supabase", logo = "supabase" },
+  { label = "Google Sheets", logo = "googlesheets" },
+]
+
+[[stack]]
+domain = "IOT"
+items = [
+  { label = "Arduino IDE", logo = "arduino" },
+  { label = "Wokwi" },
+  { label = "Cirkit Designer" },
+  { label = "Proteus 8" },
+]
+
+[[stack]]
+domain = "TOOLS"
+items = [
+  { label = "VS Code", logo = "visualstudiocode" },
+  { label = "VirtualBox", logo = "virtualbox" },
+  { label = "Laragon" },
+  { label = "DBDesigner 4" },
+  { label = "Octoparse" },
+]
+
+# Proyek unggulan. private = true berarti tanpa link.
+[[projects]]
+track = "CLOUD"
+repo = "aws-django-vpc-ec2-s3-rds"
+summary = "Django deployed to AWS in three stages: custom VPC, EC2, S3, IAM with least privilege, and RDS PostgreSQL in a private subnet"
+
+[[projects]]
+track = "SERVER"
+repo = "nginx-vhost-tls-hardening-lab"
+summary = "Multi-domain virtual hosting, HTTPS, 301 redirects, TLS hardening, and HSTS, verified with openssl, nmap, and Wireshark"
+
+[[projects]]
+track = "IDENTITY"
+repo = "sso-samba-ad-lab"
+summary = "NIS and Samba Active Directory with Linux and Windows domain join, Kerberos, and DNS SRV"
+
+[[projects]]
+track = "NETWORK"
+repo = "smart-office-vlan-packet-tracer"
+summary = "Office network with 5 VLANs, inter-VLAN routing, DHCP, and ACL-based access control"
+
+[[projects]]
+track = "CONTAINER"
+repo = "Kelompok-Framework-PCM-Gatak"
+summary = "Django app with Docker, Docker Compose, GitHub Actions, and PostgreSQL on Supabase (group project, copy of the original repository)"
+
+[[projects]]
+track = "SECURITY"
+repo = "api-key-storage"
+private = true
+summary = "API key manager with AES-256-GCM encryption, TOTP 2FA, audit log, Next.js, Prisma, and PostgreSQL, deployed on Vercel"
+
+[[projects]]
+track = "STUDY TOOL"
+repo = "aws-ccp-exam-simulator"
+demo = "https://aws-ccp-simulator-five.vercel.app"
+summary = "Unofficial bilingual (Indonesian and English) simulator for the AWS Cloud Practitioner CLF-C02 exam with a timed 65-question exam mode and a study mode, built with plain HTML and JavaScript"
+
+[[projects]]
+track = "APP"
+repo = "warehouse-pro-v3"
+summary = "Warehouse management with role-based access, atomic stock transactions, and shipment tracking"
+
+[[projects]]
+track = "APP"
+repo = "hotel-management-system"
+summary = "Hotel booking and admin dashboard in PHP and MySQL"
+
+[[projects]]
+track = "DATA"
+repo = "coffee-sales-data-analysis"
+summary = "Analysis of 149,116 coffee shop transactions in Google Sheets"
+
+# Sertifikat dan kredensial (tampil di README dan LinkedIn).
+[[credentials]]
+text = "AWS Academy Cloud Foundations (20 hours of hands-on labs)"
+
+[[credentials]]
+text = "Cisco Networking Academy: Networking Basics"
+
+[[credentials]]
+text = "AWS Educate: Introduction to Generative AI"
+
+# ---------------------------------------------------------------------
+# DATA LINKEDIN (tidak masuk README, hanya dibuat jadi .local/linkedin.md)
+# ---------------------------------------------------------------------
+[linkedin]
+headline = "Informatics Engineering Student at UMS | Cloud (AWS), Docker & Enterprise Networking (Cisco, MikroTik) | Seeking Cloud/DevOps/Network Internship"
+
+about = """
+Informatics Engineering student at Universitas Muhammadiyah Surakarta (UMS) focused on cloud, containers, and enterprise networking. I learn by building labs from scratch, verifying them, and documenting the results and the problems I ran into on GitHub.
+
+What I have built:
+• Cloud: deployed a Django app to AWS in three stages (custom VPC, EC2, S3, IAM role with least privilege, and RDS PostgreSQL in a private subnet)
+• Enterprise networking: an office network with 5 VLANs, inter-VLAN routing, DHCP, and ACLs in Cisco Packet Tracer, plus a Samba Active Directory SSO lab with Linux and Windows domain join. I also work with MikroTik.
+• Web servers and security: Nginx with HTTPS, TLS hardening, and HSTS, verified with openssl, nmap, and Wireshark
+• Containers and CI: a Django app with Docker, Docker Compose, and GitHub Actions, deployed to Railway
+• IoT and web: prototyping with Arduino, Wokwi, and Cirkit Designer, and building web apps with HTML5, CSS3, JavaScript, and TypeScript (Next.js)
+• Study tool: a bilingual AWS Cloud Practitioner exam simulator in plain HTML and JavaScript, deployed on Vercel
+• Applications: PHP and MySQL warehouse and hotel management systems, and a Next.js dashboard for API key storage with encryption and 2FA
+
+Credentials: AWS Academy Cloud Foundations (20 hours of hands-on labs), Cisco Networking Basics, and AWS Educate Introduction to Generative AI.
+
+Outside class, I am active in HIMATIF UMS and served as Event Chair for two events: the new student Meet Up and Audience (2025) and Gathering HIMATIF 1 (2026).
+
+Currently learning: Kubernetes, AWS (toward Cloud Practitioner), and Cisco networking (CCST Networking, then CCNA).
+
+Open to internships in cloud, DevOps, and network engineering. Projects and write-ups: github.com/indrwjyn
+"""
+
+# Skill yang sudah punya bukti dan boleh dipasang di LinkedIn.
+skills = [
+  "Docker", "Amazon Web Services (AWS)", "Linux", "Nginx", "GitHub Actions",
+  "PostgreSQL", "MySQL", "Django", "Python", "PHP", "HTML5", "CSS3",
+  "JavaScript", "TypeScript", "Next.js", "Tailwind CSS",
+  "VLAN", "Cisco Packet Tracer", "MikroTik", "Active Directory", "TLS",
+  "Arduino", "Wokwi",
+]
+
+# Pindahkan ke "skills" di atas hanya setelah ada proyek buktinya.
+pending_skills = ["Kubernetes"]
+
+[[linkedin.certifications]]
+name   = "AWS Academy Cloud Foundations"
+issuer = "AWS Academy"
+issued = ""   # isi bulan dan tahun kalau sudah ada
+
+[[linkedin.certifications]]
+name   = "Networking Basics"
+issuer = "Cisco Networking Academy"
+issued = "Oct 2026"
+
+[[linkedin.certifications]]
+name   = "AWS Educate Introduction to Generative AI - Training Badge"
+issuer = "Amazon Web Services (AWS)"
+issued = "Nov 2026"
+
+[[linkedin.experience]]
+organization = "Himpunan Mahasiswa Teknik Informatika UMS"
+role  = "Member, Social and Community Division"
+start = "Feb 2025"
+end   = "Feb 2026"
+
+[[linkedin.experience]]
+organization = "Himpunan Mahasiswa Teknik Informatika UMS"
+role  = "Event Chair"
+start = "Sep 2025"
+end   = "Jan 2026"
+
+# Isi About repo di GitHub (kolom Description dan Topics).
+[[github_about]]
+repo = "Kelompok-Framework-PCM-Gatak"
+description = "Website PCM Gatak (Sukoharjo) berbasis Django, tugas kelompok Pemrograman Web berbasis Framework. Bukan website resmi. Salinan dari hanif-510/Kelompok-PCM-Framework. Kontribusi saya: backend, database PostgreSQL (Supabase), dan deployment."
+topics = ["django", "python", "postgresql", "supabase", "docker", "docker-compose", "railway", "uv", "github-actions", "whitenoise", "web-development", "university-project", "group-project", "indonesia"]
+
+# Catatan celah bukti. Hapus item kalau sudah ada repo-nya.
+[todo]
+evidence_gaps = [
+  "IoT: satu repo Arduino dengan link proyek Wokwi dan screenshot simulasi",
+  "MikroTik: satu lab RouterOS (CHR di VirtualBox) dengan format lab yang sama",
+  "Kubernetes: jalankan Website PCM Gatak di kind atau minikube, lalu dokumentasikan",
+  "Sertifikasi target: AWS Certified Cloud Practitioner, CCST Networking, lalu CCNA",
+]

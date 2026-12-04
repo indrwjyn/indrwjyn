@@ -42,6 +42,7 @@ status:     Open to internships in cloud, DevOps, and network engineering
 | `NETWORK` | [smart-office-vlan-packet-tracer](https://github.com/indrwjyn/smart-office-vlan-packet-tracer) | Office network with 5 VLANs, inter-VLAN routing, DHCP, and ACL-based access control |
 | `CONTAINER` | [Kelompok-Framework-PCM-Gatak](https://github.com/indrwjyn/Kelompok-Framework-PCM-Gatak) | Django app with Docker, Docker Compose, GitHub Actions, and PostgreSQL on Supabase (group project, copy of the original repository) |
 | `SECURITY` | api-key-storage (private repository) | API key manager with AES-256-GCM encryption, TOTP 2FA, audit log, Next.js, Prisma, and PostgreSQL, deployed on Vercel |
+| `STUDY TOOL` | [aws-ccp-exam-simulator](https://github.com/indrwjyn/aws-ccp-exam-simulator) | Unofficial bilingual (Indonesian and English) simulator for the AWS Cloud Practitioner CLF-C02 exam with a timed 65-question exam mode and a study mode, built with plain HTML and JavaScript ([live demo](https://aws-ccp-simulator-five.vercel.app)) |
 | `APP` | [warehouse-pro-v3](https://github.com/indrwjyn/warehouse-pro-v3) | Warehouse management with role-based access, atomic stock transactions, and shipment tracking |
 | `APP` | [hotel-management-system](https://github.com/indrwjyn/hotel-management-system) | Hotel booking and admin dashboard in PHP and MySQL |
 | `DATA` | [coffee-sales-data-analysis](https://github.com/indrwjyn/coffee-sales-data-analysis) | Analysis of 149,116 coffee shop transactions in Google Sheets |
