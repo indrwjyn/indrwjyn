@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="560" height="200" viewBox="0 0 560 200" role="img" aria-labelledby="title desc">
   <title id="title">GitHub contribution streak</title>
-  <desc id="desc">209 total contributions, current streak 11 days, longest streak 11 days.</desc>
+  <desc id="desc">220 total contributions, current streak 11 days, longest streak 11 days.</desc>
   <rect x="0.5" y="0.5" width="559" height="199" rx="8" fill="#070b14" stroke="#1e293b"/>
 
   <g fill="none" stroke="#22d3ee" stroke-width="2" stroke-opacity="0.8">
@@ -16,7 +16,7 @@
   </g>
 
   <g font-family="'JetBrains Mono', 'SF Mono', Consolas, 'Courier New', monospace" text-anchor="middle">
-    <text x="93.5" y="98" font-size="30" font-weight="700" fill="#e6edf7">209</text>
+    <text x="93.5" y="98" font-size="30" font-weight="700" fill="#e6edf7">220</text>
     <text x="93.5" y="124" font-size="12" fill="#94a3b8" letter-spacing="0.5">Total Contributions</text>
     <text x="93.5" y="146" font-size="10" fill="#64748b">Aug 7, 2023 - Present</text>
 
