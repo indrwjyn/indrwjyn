@@ -25,7 +25,7 @@ study_end   = "Aug 2028"
 name      = "Raden Bagus Indra Wijaya Nugraha"
 role      = "Informatics Engineering student at UMS (2024 to 2028)"
 focus     = "Cloud, containers, enterprise networking"
-approach  = "Build hands-on labs, then document the proof and the problems found"
+approach  = "Design, deploy, and document infrastructure, with the proof and the problems found"
 learning  = "Kubernetes, AWS Cloud Practitioner, CCST Networking then CCNA"
 also      = "IoT prototyping with Arduino, Wokwi, and Cirkit Designer"
 community = "HIMATIF UMS, Event Chair for two events (2025 and 2026)"
@@ -169,7 +169,7 @@ text = "AWS Educate: Introduction to Generative AI"
 headline = "Informatics Engineering Student at UMS | Cloud (AWS), Docker & Enterprise Networking (Cisco, MikroTik) | Seeking Cloud/DevOps/Network Internship"
 
 about = """
-Informatics Engineering student at Universitas Muhammadiyah Surakarta (UMS) focused on cloud, containers, and enterprise networking. I learn by building labs from scratch, verifying them, and documenting the results and the problems I ran into on GitHub.
+Informatics Engineering student at Universitas Muhammadiyah Surakarta (UMS) focused on cloud, containers, and enterprise networking. I learn by building projects from scratch, verifying them, and documenting the results and the problems I ran into on GitHub.
 
 What I have built:
 • Cloud: deployed a Django app to AWS in three stages (custom VPC, EC2, S3, IAM role with least privilege, and RDS PostgreSQL in a private subnet)
