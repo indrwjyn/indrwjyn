@@ -57,6 +57,17 @@ items = [
 ]
 
 [[stack]]
+domain = "SERVICES"
+items = [
+  { label = "BIND9" },
+  { label = "Postfix" },
+  { label = "Dovecot" },
+  { label = "Roundcube" },
+  { label = "OpenDKIM" },
+  { label = "SPF DKIM DMARC" },
+]
+
+[[stack]]
 domain = "WEB"
 items = [
   { label = "HTML5", logo = "html5" },
@@ -114,6 +125,11 @@ summary = "Multi-domain virtual hosting, HTTPS, 301 redirects, TLS hardening, an
 track = "IDENTITY"
 repo = "sso-samba-ad-lab"
 summary = "NIS and Samba Active Directory with Linux and Windows domain join, Kerberos, and DNS SRV"
+
+[[projects]]
+track = "MAIL"
+repo = "mail-server-postfix-dovecot-lab"
+summary = "Mail server on Debian 12 with BIND9, Postfix, Dovecot, and Roundcube, hardened with TLS, SPF, DKIM, and DMARC, with screenshot proof for every step"
 
 [[projects]]
 track = "NETWORK"
@@ -175,6 +191,7 @@ What I have built:
 • Cloud: deployed a Django app to AWS in three stages (custom VPC, EC2, S3, IAM role with least privilege, and RDS PostgreSQL in a private subnet)
 • Enterprise networking: an office network with 5 VLANs, inter-VLAN routing, DHCP, and ACLs in Cisco Packet Tracer, plus a Samba Active Directory SSO lab with Linux and Windows domain join. I also work with MikroTik.
 • Web servers and security: Nginx with HTTPS, TLS hardening, and HSTS, verified with openssl, nmap, and Wireshark
+• Mail infrastructure: a mail server with DNS (BIND9), Postfix, Dovecot, and Roundcube, secured with TLS, SPF, DKIM, and DMARC
 • Containers and CI: a Django app with Docker, Docker Compose, and GitHub Actions, deployed to Railway
 • IoT and web: prototyping with Arduino, Wokwi, and Cirkit Designer, and building web apps with HTML5, CSS3, JavaScript, and TypeScript (Next.js)
 • Study tool: a bilingual AWS Cloud Practitioner exam simulator in plain HTML and JavaScript, deployed on Vercel
@@ -192,6 +209,7 @@ Open to internships in cloud, DevOps, and network engineering. Projects and writ
 # Skill yang sudah punya bukti dan boleh dipasang di LinkedIn.
 skills = [
   "Docker", "Amazon Web Services (AWS)", "Linux", "Nginx", "GitHub Actions",
+  "DNS", "Postfix", "Dovecot", "Email Security",
   "PostgreSQL", "MySQL", "Django", "Python", "PHP", "HTML5", "CSS3",
   "JavaScript", "TypeScript", "Next.js", "Tailwind CSS",
   "VLAN", "Cisco Packet Tracer", "MikroTik", "Active Directory", "TLS",
@@ -233,6 +251,11 @@ end   = "Jan 2026"
 repo = "Kelompok-Framework-PCM-Gatak"
 description = "Website PCM Gatak (Sukoharjo) berbasis Django, tugas kelompok Pemrograman Web berbasis Framework. Bukan website resmi. Salinan dari hanif-510/Kelompok-PCM-Framework. Kontribusi saya: backend, database PostgreSQL (Supabase), dan deployment."
 topics = ["django", "python", "postgresql", "supabase", "docker", "docker-compose", "railway", "uv", "github-actions", "whitenoise", "web-development", "university-project", "group-project", "indonesia"]
+
+[[github_about]]
+repo = "mail-server-postfix-dovecot-lab"
+description = "Mail server lab on Debian 12: BIND9 DNS, Postfix, Dovecot, Roundcube, TLS, SPF, DKIM, and DMARC, with screenshot proof for every step"
+topics = ["debian", "mail-server", "postfix", "dovecot", "roundcube", "bind9", "dns", "opendkim", "spf", "dkim", "dmarc", "tls", "virtualbox", "linux", "university-project"]
 
 # Catatan celah bukti. Hapus item kalau sudah ada repo-nya.
 [todo]
