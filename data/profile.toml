@@ -54,6 +54,9 @@ items = [
   { label = "Samba AD DC" },
   { label = "TLS and HSTS" },
   { label = "Wireshark", logo = "wireshark" },
+  { label = "Zabbix", logo = "zabbix" },
+  { label = "FreeRADIUS 802.1X" },
+  { label = "iptables and Fail2ban" },
 ]
 
 [[stack]]
@@ -79,6 +82,8 @@ items = [
   { label = "PHP", logo = "php" },
   { label = "Python", logo = "python" },
   { label = "Django", logo = "django" },
+  { label = "Django REST Framework" },
+  { label = "React", logo = "react" },
 ]
 
 [[stack]]
@@ -89,6 +94,10 @@ items = [
   { label = "Prisma", logo = "prisma" },
   { label = "Supabase", logo = "supabase" },
   { label = "Google Sheets", logo = "googlesheets" },
+  { label = "PySpark", logo = "apachespark" },
+  { label = "Streamlit", logo = "streamlit" },
+  { label = "Jupyter", logo = "jupyter" },
+  { label = "IndoBERT" },
 ]
 
 [[stack]]
@@ -110,61 +119,108 @@ items = [
   { label = "Octoparse" },
 ]
 
-# Proyek unggulan. private = true berarti tanpa link.
+# Proyek unggulan, dikelompokkan per domain. Urutan domain mengikuti kemunculan pertama.
+# private = true berarti tanpa link. demo = link situs live (opsional).
+
 [[projects]]
-track = "CLOUD"
+domain = "CLOUD"
 repo = "aws-django-vpc-ec2-s3-rds"
 summary = "Django deployed to AWS in three stages: custom VPC, EC2, S3, IAM with least privilege, and RDS PostgreSQL in a private subnet"
 
 [[projects]]
-track = "SERVER"
-repo = "nginx-vhost-tls-hardening-lab"
-summary = "Multi-domain virtual hosting, HTTPS, 301 redirects, TLS hardening, and HSTS, verified with openssl, nmap, and Wireshark"
+domain = "CLOUD"
+repo = "campusevent-serverless-aws"
+summary = "Architecture documentation and build evidence for a serverless campus event registration system on AWS"
 
 [[projects]]
-track = "IDENTITY"
-repo = "sso-samba-ad-lab"
-summary = "NIS and Samba Active Directory with Linux and Windows domain join, Kerberos, and DNS SRV"
-
-[[projects]]
-track = "MAIL"
-repo = "mail-server-postfix-dovecot-lab"
-summary = "Mail server on Debian 12 with BIND9, Postfix, Dovecot, and Roundcube, hardened with TLS, SPF, DKIM, and DMARC, with screenshot proof for every step"
-
-[[projects]]
-track = "NETWORK"
-repo = "smart-office-vlan-packet-tracer"
-summary = "Office network with 5 VLANs, inter-VLAN routing, DHCP, and ACL-based access control"
-
-[[projects]]
-track = "CONTAINER"
+domain = "CLOUD"
 repo = "Kelompok-Framework-PCM-Gatak"
 summary = "Django app with Docker, Docker Compose, GitHub Actions, and PostgreSQL on Supabase (group project, copy of the original repository)"
 
 [[projects]]
-track = "SECURITY"
+domain = "NETWORK"
+repo = "enterprise-wlan-8021x-lab"
+summary = "Enterprise network in VirtualBox with 802.1Q VLANs, inter-VLAN routing, and FreeRADIUS 802.1X (PEAP)"
+
+[[projects]]
+domain = "NETWORK"
+repo = "linux-mikrotik-hardening-lab"
+summary = "Network hardening on Debian 12 and MikroTik RouterOS 7 with stateful iptables, Fail2ban, and address lists"
+
+[[projects]]
+domain = "NETWORK"
+repo = "zabbix-mikrotik-observability-lab"
+summary = "Network observability with Zabbix 7.0 and MikroTik RouterOS 7 using SNMPv2c/v3 and rsyslog"
+
+[[projects]]
+domain = "NETWORK"
+repo = "smart-office-vlan-packet-tracer"
+summary = "Office network with 5 VLANs, inter-VLAN routing, DHCP, and ACL-based access control"
+
+[[projects]]
+domain = "SYSTEMS"
+repo = "nginx-vhost-tls-hardening-lab"
+summary = "Multi-domain virtual hosting, HTTPS, 301 redirects, TLS hardening, and HSTS, verified with openssl, nmap, and Wireshark"
+
+[[projects]]
+domain = "SYSTEMS"
+repo = "mail-server-postfix-dovecot-lab"
+summary = "Mail server on Debian 12 with BIND9, Postfix, Dovecot, and Roundcube, hardened with TLS, SPF, DKIM, and DMARC, with screenshot proof for every step"
+
+[[projects]]
+domain = "SYSTEMS"
+repo = "sso-samba-ad-lab"
+summary = "NIS and Samba Active Directory with Linux and Windows domain join, Kerberos, and DNS SRV"
+
+[[projects]]
+domain = "APP"
+repo = "web-paud-aisyiyah-pabelan"
+summary = "Profile website for PAUD 'Aisyiyah Pabelan built with Django REST Framework, React, and PostgreSQL"
+
+[[projects]]
+domain = "APP"
 repo = "api-key-storage"
 private = true
 summary = "API key manager with AES-256-GCM encryption, TOTP 2FA, audit log, Next.js, Prisma, and PostgreSQL, deployed on Vercel"
 
 [[projects]]
-track = "STUDY TOOL"
-repo = "aws-ccp-exam-simulator"
-demo = "https://aws-ccp-simulator-five.vercel.app"
-summary = "Unofficial bilingual (Indonesian and English) simulator for the AWS Cloud Practitioner CLF-C02 exam with a timed 65-question exam mode and a study mode, built with plain HTML and JavaScript"
-
-[[projects]]
-track = "APP"
+domain = "APP"
 repo = "warehouse-pro-v3"
 summary = "Warehouse management with role-based access, atomic stock transactions, and shipment tracking"
 
 [[projects]]
-track = "APP"
+domain = "APP"
 repo = "hotel-management-system"
 summary = "Hotel booking and admin dashboard in PHP and MySQL"
 
 [[projects]]
-track = "DATA"
+domain = "APP"
+repo = "academic-quick-add-calendar"
+summary = "Zero-backend web app that turns university assignment reminders into Google Calendar events"
+
+[[projects]]
+domain = "APP"
+repo = "aws-ccp-exam-simulator"
+demo = "https://aws-ccp-simulator-five.vercel.app"
+summary = "Unofficial bilingual (Indonesian and English) simulator for the AWS Cloud Practitioner CLF-C02 exam with a timed exam mode and a study mode"
+
+[[projects]]
+domain = "DATA"
+repo = "earthquake-data-platform"
+summary = "Earthquake data pipeline on UTC time windows with REST API ingestion, a PySpark quality gate, and a warehouse layer"
+
+[[projects]]
+domain = "DATA"
+repo = "earthquake-streamlit-dashboard"
+summary = "End-to-end earthquake data pipeline with an interactive monitoring dashboard in Streamlit"
+
+[[projects]]
+domain = "DATA"
+repo = "bni-sentiment-indobert"
+summary = "Sentiment analysis of BNI wondr app reviews from the Play Store with IndoBERT and Streamlit"
+
+[[projects]]
+domain = "DATA"
 repo = "coffee-sales-data-analysis"
 summary = "Analysis of 149,116 coffee shop transactions in Google Sheets"
 
@@ -188,14 +244,15 @@ about = """
 Informatics Engineering student at Universitas Muhammadiyah Surakarta (UMS) focused on cloud, containers, and enterprise networking. I learn by building projects from scratch, verifying them, and documenting the results and the problems I ran into on GitHub.
 
 What I have built:
-• Cloud: deployed a Django app to AWS in three stages (custom VPC, EC2, S3, IAM role with least privilege, and RDS PostgreSQL in a private subnet)
-• Enterprise networking: an office network with 5 VLANs, inter-VLAN routing, DHCP, and ACLs in Cisco Packet Tracer, plus a Samba Active Directory SSO lab with Linux and Windows domain join. I also work with MikroTik.
+• Cloud: deployed a Django app to AWS in three stages (custom VPC, EC2, S3, IAM role with least privilege, and RDS PostgreSQL in a private subnet), and documented a serverless campus event registration system on AWS
+• Enterprise networking: 802.1Q VLANs and inter-VLAN routing, 802.1X with FreeRADIUS, MikroTik RouterOS 7 and Debian hardening, Zabbix monitoring with SNMP, ACL-based segmentation in Cisco Packet Tracer, and a Samba Active Directory SSO setup with Linux and Windows domain join
 • Web servers and security: Nginx with HTTPS, TLS hardening, and HSTS, verified with openssl, nmap, and Wireshark
 • Mail infrastructure: a mail server with DNS (BIND9), Postfix, Dovecot, and Roundcube, secured with TLS, SPF, DKIM, and DMARC
 • Containers and CI: a Django app with Docker, Docker Compose, and GitHub Actions, deployed to Railway
 • IoT and web: prototyping with Arduino, Wokwi, and Cirkit Designer, and building web apps with HTML5, CSS3, JavaScript, and TypeScript (Next.js)
 • Study tool: a bilingual AWS Cloud Practitioner exam simulator in plain HTML and JavaScript, deployed on Vercel
-• Applications: PHP and MySQL warehouse and hotel management systems, and a Next.js dashboard for API key storage with encryption and 2FA
+• Applications: a school profile website with Django REST Framework, React, and PostgreSQL, PHP and MySQL warehouse and hotel management systems, and a Next.js dashboard for API key storage with encryption and 2FA
+• Data: an earthquake data pipeline with REST API ingestion and a PySpark quality gate, a Streamlit monitoring dashboard, and IndoBERT sentiment analysis of app reviews
 
 Credentials: AWS Academy Cloud Foundations (20 hours of hands-on labs), Cisco Networking Basics, and AWS Educate Introduction to Generative AI.
 
@@ -214,6 +271,7 @@ skills = [
   "JavaScript", "TypeScript", "Next.js", "Tailwind CSS",
   "VLAN", "Cisco Packet Tracer", "MikroTik", "Active Directory", "TLS",
   "Arduino", "Wokwi",
+  "Zabbix", "FreeRADIUS", "SNMP", "PySpark", "Streamlit", "React", "Django REST Framework",
 ]
 
 # Pindahkan ke "skills" di atas hanya setelah ada proyek buktinya.
@@ -261,7 +319,6 @@ topics = ["debian", "mail-server", "postfix", "dovecot", "roundcube", "bind9", "
 [todo]
 evidence_gaps = [
   "IoT: satu repo Arduino dengan link proyek Wokwi dan screenshot simulasi",
-  "MikroTik: satu lab RouterOS (CHR di VirtualBox) dengan format lab yang sama",
   "Kubernetes: jalankan Website PCM Gatak di kind atau minikube, lalu dokumentasikan",
   "Sertifikasi target: AWS Certified Cloud Practitioner, CCST Networking, lalu CCNA",
 ]
