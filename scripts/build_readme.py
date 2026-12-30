@@ -10,6 +10,7 @@ Requires Python 3.11 or newer (tomllib is part of the standard library).
 
 import argparse
 import sys
+from html import escape
 from pathlib import Path
 
 try:
@@ -51,16 +52,25 @@ def build_readme(data):
         for group in data["stack"]
     )
 
-    project_rows = []
+    groups = {}
     for p in data["projects"]:
-        if p.get("private"):
-            name = f"{p['repo']} (private repository)"
-        else:
-            name = f"[{p['repo']}](https://github.com/{user}/{p['repo']})"
-        summary = p["summary"]
-        if p.get("demo"):
-            summary += f" ([live demo]({p['demo']}))"
-        project_rows.append(f"| `{p['track']}` | {name} | {summary} |")
+        groups.setdefault(p.get("domain") or p["track"], []).append(p)
+
+    project_rows = ["<table>", "  <tr><th>Domain</th><th>Project</th><th>Summary</th></tr>"]
+    for domain, items in groups.items():
+        for index, p in enumerate(items):
+            if p.get("private"):
+                name = f"{escape(p['repo'])} (private)"
+            else:
+                name = f'<a href="https://github.com/{user}/{p["repo"]}">{escape(p["repo"])}</a>'
+            summary = escape(p["summary"])
+            if p.get("demo"):
+                summary += f' (<a href="{p["demo"]}">live demo</a>)'
+            first = ""
+            if index == 0:
+                first = f'<td rowspan="{len(items)}" valign="top"><code>{escape(domain)}</code></td>'
+            project_rows.append(f"  <tr>{first}<td>{name}</td><td>{summary}</td></tr>")
+    project_rows.append("</table>")
     project_rows = "\n".join(project_rows)
 
     credentials = "\n".join(f"- {c['text']}" for c in data["credentials"])
@@ -95,8 +105,6 @@ def build_readme(data):
 
 <img src="./assets/section-projects.svg" alt="Projects" width="100%">
 
-| Track | Project | Summary |
-| --- | --- | --- |
 {project_rows}
 
 <img src="./assets/section-credentials.svg" alt="Credentials" width="100%">
